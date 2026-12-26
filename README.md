@@ -1,12 +1,11 @@
+<p align="center">
+<img width="1000" height="30" alt="image" src="https://myimgs.org/storage/images/35513/Tumblr_l_23736222376360.png" />
+</p>
+
 <p align=center>
 <img width="150" height="150" alt="image" src="https://myimgs.org/storage/images/112027/IMG_1870.jpg" />
 <p align=center> 
 i am always playing as $\texttt{\color{#d89c4a}this guy.}$
-
-
-<p align="center">
-<img width="1000" height="30" alt="image" src="https://myimgs.org/storage/images/35513/Tumblr_l_23736222376360.png" />
-</p>
 
 <p align=center> 
 my *<a href="https://spring-feverr.carrd.co/">commissions</a>* are open! portfolio, tos, and whatever is inside that link
