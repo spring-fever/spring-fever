@@ -1,3 +1,7 @@
+<p align=center>
+<img width="150" height="150" alt="image" src="https://myimgs.org/storage/images/112027/IMG_1870.jpg" />
+<p align=center> 
+i am always playing as $\texttt{\color{#d89c4a}this guy.}$
 
 
 <p align="center">
